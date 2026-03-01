@@ -1,0 +1,10 @@
+.env
+.env.local
+.env.development
+
+node_modules/
+
+bin/
+obj/
+.vs/
+*.user
